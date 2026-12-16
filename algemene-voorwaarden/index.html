@@ -31,7 +31,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <!-- Root-absolute URLs throughout: this page is served both as
        /algemene-voorwaarden and /algemene-voorwaarden/ (see vercel.json). -->
-  <link rel="stylesheet" href="/assets/css/styles.css?v=4">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=5">
 </head>
 <body>
 
@@ -74,20 +74,31 @@
         </li>
       </ul>
 
-      <!-- Eerdere versies (art. 2.6: vorige versies blijven hier beschikbaar; nooit een entry verwijderen,
-           nieuwste bovenaan). v1.1 (getekend door een klant) nog toevoegen zodra de PDF is aangeleverd. -->
-      <h2 class="legal__heading">Eerdere versies</h2>
-      <ul class="legal__docs">
-        <li class="legal__doc">
-          <div class="legal__doc-text">
-            <p class="legal__doc-title">Algemene Voorwaarden KipIntel – Pluimveehouders</p>
-            <p class="legal__doc-meta">Versie 1.2 · vervangen door versie 1.3 (december 2026) · PDF</p>
-          </div>
-          <div class="legal__doc-actions">
-            <a class="btn btn--outline" href="/algemene-voorwaarden/kipintel-algemene-voorwaarden-pluimveehouders-v1.2.pdf" download>Download (PDF)</a>
-          </div>
-        </li>
-      </ul>
+      <!-- Eerdere versies (art. 2.6: vorige versies blijven hier beschikbaar; nooit een entry
+           verwijderen, nieuwste bovenaan). Standaard ingeklapt; <details> werkt zonder JavaScript. -->
+      <details class="legal__archive">
+        <summary class="legal__archive-toggle"><h2 class="legal__heading">Eerdere versies</h2></summary>
+        <ul class="legal__docs">
+          <li class="legal__doc">
+            <div class="legal__doc-text">
+              <p class="legal__doc-title">Algemene Voorwaarden KipIntel – Pluimveehouders</p>
+              <p class="legal__doc-meta">Versie 1.2 · oktober 2026 · PDF</p>
+            </div>
+            <div class="legal__doc-actions">
+              <a class="btn btn--outline" href="/algemene-voorwaarden/kipintel-algemene-voorwaarden-pluimveehouders-v1.2.pdf" download>Download (PDF)</a>
+            </div>
+          </li>
+          <li class="legal__doc">
+            <div class="legal__doc-text">
+              <p class="legal__doc-title">Algemene Voorwaarden KipIntel – Pluimveehouders</p>
+              <p class="legal__doc-meta">Versie 1.1 · augustus 2026 · PDF</p>
+            </div>
+            <div class="legal__doc-actions">
+              <a class="btn btn--outline" href="/algemene-voorwaarden/kipintel-algemene-voorwaarden-pluimveehouders-v1.1.pdf" download>Download (PDF)</a>
+            </div>
+          </li>
+        </ul>
+      </details>
 
       <p class="legal__note">Wilt u een exemplaar per e-mail ontvangen? Mail naar <a href="mailto:info@kipintel.nl">info@kipintel.nl</a>, dan sturen we het u kosteloos toe.</p>
     </div>
